@@ -1,0 +1,18 @@
+# Rust
+target/
+**/target/
+
+# Node
+node_modules/
+
+# Tauri build artifacts
+src-tauri/target/
+*.deb
+*.AppImage
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log*
